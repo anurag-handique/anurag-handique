@@ -3,13 +3,13 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuraghandique.dev@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://anuraghandique.com/)
 
-## 👨‍💻 Lead Software Engineer
+## 👨‍💻 Software Engineer
 
 > Passionate engineering leader with extensive experience architecting, developing, and delivering full-stack web and mobile solutions. Proven track record of single-handedly leading complex projects from concept to completion, driving innovation, and mentoring development teams to success.
 
 ## 🚀 Professional Experience
 
-- **Lead Software Engineer** driving end-to-end development of multiple web and mobile applications
+- **Software Engineer** driving end-to-end development of multiple web and mobile applications
 - **Technical Team Lead** overseeing architecture design, implementation, and deployment strategies
 - **Project Manager** coordinating cross-functional teams and ensuring on-time delivery
 - **Full-Stack Developer** with expertise across the entire development lifecycle
