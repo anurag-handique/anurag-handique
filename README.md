@@ -7,22 +7,6 @@
 
 > Passionate engineering leader with extensive experience architecting, developing, and delivering full-stack web and mobile solutions. Proven track record of single-handedly leading complex projects from concept to completion, driving innovation, and mentoring development teams to success.
 
-## 🚀 Professional Experience
-
-- **Software Engineer** driving end-to-end development of multiple web and mobile applications
-- **Technical Team Lead** overseeing architecture design, implementation, and deployment strategies
-- **Project Manager** coordinating cross-functional teams and ensuring on-time delivery
-- **Full-Stack Developer** with expertise across the entire development lifecycle
-
-## 💼 Project Highlights
-
-- **🌐 Enterprise E-commerce Platform** - Led architecture and development of a scalable e-commerce solution handling 10K+ daily users with real-time inventory management
-- **📱 Cross-platform Mobile Application** - Single-handedly built and deployed native-like mobile experiences using React Native
-- **☁️ Cloud Migration Initiative** - Orchestrated migration of legacy systems to AWS cloud infrastructure, reducing operational costs by 40%
-- **🔄 Real-time Data Processing Pipeline** - Engineered high-throughput data streaming solution using Apache Kafka for financial analytics
-
-## 🛠️ Technical Stack
-
 ### Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -69,6 +53,22 @@
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Quartz Scheduler](https://img.shields.io/badge/Quartz-46C4B0?style=for-the-badge&logo=quartz&logoColor=white)
+
+## 🚀 Professional Experience
+
+- **Software Engineer** driving end-to-end development of multiple web and mobile applications
+- **Technical Team Lead** overseeing architecture design, implementation, and deployment strategies
+- **Project Manager** coordinating cross-functional teams and ensuring on-time delivery
+- **Full-Stack Developer** with expertise across the entire development lifecycle
+
+## 💼 Project Highlights
+
+- **🌐 Enterprise E-commerce Platform** - Led architecture and development of a scalable e-commerce solution handling 10K+ daily users with real-time inventory management
+- **📱 Cross-platform Mobile Application** - Single-handedly built and deployed native-like mobile experiences using React Native
+- **☁️ Cloud Migration Initiative** - Orchestrated migration of legacy systems to AWS cloud infrastructure, reducing operational costs by 40%
+- **🔄 Real-time Data Processing Pipeline** - Engineered high-throughput data streaming solution using Apache Kafka for financial analytics
+
+## 🛠️ Technical Stack
 
 ## 🏆 Certifications
 
