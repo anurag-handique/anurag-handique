@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://anuraghandique.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=50&lines=Java+%7C+Spring+Boot+%7C+Microservices;React+%7C+React+Native+%7C+TypeScript;AWS+%7C+Docker+%7C+Kubernetes+%7C+Kafka;I+lead+projects+from+idea+to+production+%F0%9F%9A%80;Open+to+Senior+%2F+Lead+Engineering+roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=50&lines=Java+%7C+Spring+Boot+%7C+Microservices;Distributed+Systems+%7C+System+Design;React+%7C+React+Native+%7C+TypeScript;AWS+%7C+Docker+%7C+Kubernetes+%7C+Kafka;I+lead+projects+from+idea+to+production+%F0%9F%9A%80;Open+to+SDE-2+%2F+Senior+Engineer+roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-Open%20to%20Opportunities-22C55E?style=flat-square&logo=handshake&logoColor=white" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/ROLE-Senior%20Full--Stack%20%7C%20Tech%20Lead-A78BFA?style=flat-square" alt="Role"/>
+  <img src="https://img.shields.io/badge/STATUS-Open%20to%20SDE--2%20Roles-22C55E?style=flat-square&logo=handshake&logoColor=white" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/TARGET-SDE--2%20%7C%20Senior%20SWE%20%7C%20Tech%20Lead-A78BFA?style=flat-square" alt="Role"/>
   <img src="https://img.shields.io/badge/FOCUS-Backend%20%E2%80%A2%20Cloud%20%E2%80%A2%20Mobile-38BDF8?style=flat-square" alt="Focus"/>
 </p>
 
@@ -26,24 +26,26 @@
 
 ## 🧑‍💻 About Me
 
-```java
-public class AnuragHandique extends SoftwareEngineer {
+<p align="center">
+  <img src="./assets/about-terminal.svg" width="100%" alt="Terminal: Anurag Handique — Software Engineer building distributed backends, event-driven pipelines and cloud-native systems; open to SDE-2 and Senior roles"/>
+</p>
 
-    String   role       = "Full-Stack Engineer · Technical Team Lead";
-    String[] core       = { "Java", "Spring Boot", "React", "React Native", "TypeScript" };
-    String[] cloud      = { "AWS", "Docker", "Kubernetes", "Jenkins", "GitHub Actions" };
-    String[] dataLayer  = { "PostgreSQL", "MySQL", "MongoDB", "Redis", "Kafka", "RabbitMQ" };
-    String   superpower = "Owning products end-to-end — architecture → code → deploy → team";
-
-    String currentlyLearning() {
-        return "Microservices on Kubernetes · Real-time systems (WebSockets) · AI-powered features";
-    }
-}
-```
-
-> **Engineering leader** who architects, builds and ships full-stack web & mobile products.
-> Proven record of **single-handedly leading complex projects from concept to production**,
-> driving innovation, and mentoring developers into high-performing teams.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>⚙️ I own the whole lifecycle</h4>
+      From system design and API contracts to production rollout and on-call fixes — I've taken products from a blank repo to real users, often as the lead engineer.
+    </td>
+    <td width="33%" valign="top">
+      <h4>📐 I design for scale, not demos</h4>
+      Services built around clear domain boundaries, async messaging, caching and observability — so they stay fast and debuggable as traffic grows.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤝 I make teams faster</h4>
+      Code reviews, design docs and mentoring that turn juniors into owners — plus clear trade-off calls that non-technical stakeholders can act on.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -66,7 +68,7 @@ public class AnuragHandique extends SoftwareEngineer {
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,spring,nodejs,express,react,redux,tailwind,materialui,bootstrap&perline=13" alt="Languages & frameworks"/>
     <br/>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq,aws,docker,kubernetes,jenkins,githubactions,git,postman&perline=13" alt="Data, cloud & tools"/>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,rabbitmq,aws,docker,kubernetes,jenkins&perline=13" alt="Data, cloud & tools"/>
   </a>
 </p>
 
@@ -81,10 +83,85 @@ public class AnuragHandique extends SoftwareEngineer {
 | **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
 | **Messaging & Scheduling** | ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Quartz](https://img.shields.io/badge/Quartz_Scheduler-46C4B0?style=flat-square) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
 
 </details>
+
+---
+
+## 🧠 Engineering Depth
+
+> Tools change every year. These are the fundamentals I bring to every system I build.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏛️ System Design &amp; Architecture</h4>
+      <ul>
+        <li>High-level &amp; low-level design (HLD / LLD)</li>
+        <li>Microservices, domain-driven service boundaries</li>
+        <li>Horizontal scaling, load balancing, stateless services</li>
+        <li>Caching strategies: cache-aside, TTLs, invalidation (Redis)</li>
+        <li>SOLID principles &amp; Gang-of-Four design patterns</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔀 Distributed &amp; Event-Driven Systems</h4>
+      <ul>
+        <li>Event-driven architecture with Kafka &amp; RabbitMQ</li>
+        <li>Producer / consumer design, partitions &amp; consumer groups</li>
+        <li>Retries, idempotency and failure handling</li>
+        <li>Async workflows &amp; scheduled / batch jobs (Quartz)</li>
+        <li>Real-time communication with WebSockets</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>☕ Backend Engineering (Java)</h4>
+      <ul>
+        <li>Java concurrency &amp; multithreading</li>
+        <li>RESTful API design, versioning &amp; OpenAPI contracts</li>
+        <li>Spring Security: JWT, OAuth2, role-based access control</li>
+        <li>JPA / Hibernate tuning: N+1, fetch strategies, batching</li>
+        <li>Unit &amp; integration testing (JUnit, Mockito)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗄️ Data Engineering &amp; Storage</h4>
+      <ul>
+        <li>Relational schema design &amp; normalization</li>
+        <li>Indexing &amp; query optimization (PostgreSQL / MySQL)</li>
+        <li>Transactions, isolation levels &amp; consistency trade-offs</li>
+        <li>SQL vs NoSQL data modelling (MongoDB)</li>
+        <li>High-throughput streaming data pipelines</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>☁️ Cloud-Native &amp; Platform</h4>
+      <ul>
+        <li>AWS architecture &amp; cost optimization</li>
+        <li>Containerization (Docker) &amp; orchestration (Kubernetes)</li>
+        <li>CI/CD pipeline design &amp; zero-downtime deployments</li>
+        <li>Legacy → cloud migration strategy</li>
+        <li>Logging, monitoring &amp; production debugging</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔐 Security &amp; Problem Solving</h4>
+      <ul>
+        <li>Secure coding &amp; OWASP Top 10 awareness</li>
+        <li>Network defense fundamentals (EC-Council certified)</li>
+        <li>Data structures &amp; algorithms</li>
+        <li>Performance profiling &amp; bottleneck analysis</li>
+        <li>Root-cause analysis of production incidents</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -190,7 +267,7 @@ public class AnuragHandique extends SoftwareEngineer {
 ## 📫 Let's Build Something Great
 
 <p align="center">
-  <b>Hiring for a Senior Full-Stack, Backend or Tech Lead role?</b> I'd love to talk.<br/><br/>
+  <b>Hiring for an SDE-2, Senior Backend / Full-Stack or Tech Lead role?</b> I'd love to talk.<br/><br/>
   <a href="mailto:anuraghandique.dev@gmail.com"><img src="https://img.shields.io/badge/anuraghandique.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/anurag-handique/"><img src="https://img.shields.io/badge/LinkedIn-anurag--handique-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://anuraghandique.com/"><img src="https://img.shields.io/badge/anuraghandique.com-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
