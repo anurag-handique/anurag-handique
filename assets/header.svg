@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/><stop offset="0.5" stop-color="#302b63"/><stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c4b5fd"/><stop offset="0.5" stop-color="#ffffff"/><stop offset="1" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a78bfa" stroke-opacity="0.18"/>
+    </pattern>
+    <style>
+      .name { font: 800 76px 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 2px; }
+      .sub  { font: 600 21px 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #ddd6fe; letter-spacing: 3px; }
+      .float { animation: float 6s ease-in-out infinite; }
+      .fade { animation: fade 2.5s ease-out both; }
+      .orb { animation: drift 12s ease-in-out infinite alternate; }
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+      @keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+      @keyframes drift { from { transform: translate(0,0) } to { transform: translate(60px,20px) } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g transform="translate(0,170) skewX(-25)"><rect x="-200" y="0" width="1800" height="130" fill="url(#grid)"/></g>
+  <circle class="orb" cx="180" cy="80" r="90" fill="#7c3aed" opacity="0.25"/>
+  <circle class="orb" cx="1020" cy="220" r="110" fill="#ec4899" opacity="0.18"/>
+  <g class="float">
+    <!-- extruded layers for a 3D depth effect -->
+    <text x="608" y="158" class="name" fill="#0b0920">Anurag Handique</text>
+    <text x="607" y="157" class="name" fill="#1e1b4b">Anurag Handique</text>
+    <text x="606" y="156" class="name" fill="#1e1b4b">Anurag Handique</text>
+    <text x="605" y="155" class="name" fill="#25205e">Anurag Handique</text>
+    <text x="604" y="154" class="name" fill="#2e2873">Anurag Handique</text>
+    <text x="603" y="153" class="name" fill="#3b3191">Anurag Handique</text>
+    <text x="602" y="152" class="name" fill="#4c3fb0">Anurag Handique</text>
+    <text x="601" y="151" class="name" fill="#5b4bcc">Anurag Handique</text>
+    <text x="600" y="150" class="name" fill="url(#face)">Anurag Handique</text>
+  </g>
+  <text x="600" y="215" class="sub fade">FULL-STACK ENGINEER  •  TECH LEAD  •  CLOUD &amp; DISTRIBUTED SYSTEMS</text>
+</svg>

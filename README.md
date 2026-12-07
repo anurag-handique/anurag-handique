@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Anurag%20Handique&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20Tech%20Lead%20%E2%80%A2%20Cloud%20%26%20Distributed%20Systems&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Anurag Handique" />
+  <img src="./assets/header.svg" width="100%" alt="Anurag Handique — Full-Stack Engineer, Tech Lead" />
 </p>
 
 <p align="center">
@@ -140,8 +140,12 @@ public class AnuragHandique extends SoftwareEngineer {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anurag-handique&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anurag-handique&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top languages"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details"/>
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most committed languages"/>
 </p>
 
 <p align="center">
@@ -149,7 +153,8 @@ public class AnuragHandique extends SoftwareEngineer {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anurag-handique&bg_color=0D1117&color=A78BFA&line=7C3AED&point=F472B6&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language"/>
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive time"/>
 </p>
 
 <p align="center">
@@ -192,5 +197,5 @@ public class AnuragHandique extends SoftwareEngineer {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
+  <img src="./assets/footer.svg" width="100%" alt=""/>
 </p>
